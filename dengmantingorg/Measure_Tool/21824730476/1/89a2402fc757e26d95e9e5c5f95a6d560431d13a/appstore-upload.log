@@ -1,0 +1,8 @@
+Running altool at path '/Applications/Xcode_16.4.app/Contents/SharedFrameworks/ContentDeliveryServices.framework/Frameworks/AppStoreService.framework/Support/altool'...
+2026-02-09 12:18:29.716  INFO: [altool.60000223C080] [ContentDelivery.Uploader.60000223C080] 
+==========================================
+UPLOAD SUCCEEDED with 0 warnings, 0 messages
+Delivery UUID: dbf96696-edd6-4261-ac90-5bb999c2e0a1
+Transferred 2210536 bytes in 0.093 seconds (23.9MB/s)
+==========================================
+No errors uploading 'Measure_Tool.ipa/Measure_Tool.ipa'
